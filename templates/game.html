@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ game.name }} - GamersWorld</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="/" class="logo">
+        GAMERS<span>WORLD</span>
+    </a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/#games">Games</a>
+        <a href="/#about">About</a>
+    </nav>
+
+</header>
+
+
+<section class="game-detail-page">
+
+    <a href="/#games" class="back-button">
+        ← BACK TO GAMES
+    </a>
+
+    <div class="game-detail">
+
+        <div class="detail-image">
+
+            <img
+                src="{{ game.image }}"
+                alt="{{ game.name }}"
+            >
+
+        </div>
+
+
+        <div class="detail-content">
+
+            <span class="small-label">
+                GAME INFORMATION
+            </span>
+
+            <h1>{{ game.name }}</h1>
+
+            <p class="detail-description">
+                {{ game.description }}
+                <a
+    href="{{ game.download_url }}"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="download-button"
+>
+    <span>⬇</span> DOWNLOAD / GET GAME
+</a>
+            </p>
+
+            <div class="game-information">
+
+                <div>
+                    <strong>Developer</strong>
+                    <p>{{ game.developer }}</p>
+                </div>
+
+                <div>
+                    <strong>Release Date</strong>
+                    <p>{{ game.release }}</p>
+                </div>
+
+                <div>
+                    <strong>Genre</strong>
+                    <p>{{ game.genre }}</p>
+                </div>
+
+                <div>
+                    <strong>Platforms</strong>
+                    <p>{{ game.platform }}</p>
+                </div>
+
+                <div>
+                    <strong>Game Mode</strong>
+                    <p>{{ game.mode }}</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="game-features">
+
+        <h2>GAME FEATURES</h2>
+
+        <ul>
+
+            {% for feature in game.features %}
+
+            <li>{{ feature }}</li>
+
+            {% endfor %}
+
+        </ul>
+
+    </div>
+
+    <a href="/#games" class="button">
+        EXPLORE MORE GAMES
+    </a>
+
+</section>
+
+
+<footer>
+
+    <p>© 2026 GamersWorld. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
