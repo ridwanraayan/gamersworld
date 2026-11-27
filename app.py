@@ -21,7 +21,7 @@ games = [
             "Discover different regions and stories"
         ],
         "download_url": "https://genshin.hoyoverse.com/en/",
-        "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1200"
+        "image": "/static/images/genshin.png"
     },
 
     {
@@ -40,7 +40,7 @@ games = [
             "Craft tools and equipment",
             "Survival and Creative modes"
         ],
-        "image": "https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=1200"
+        "image": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/NewKeyArt_Header.jpg?v=1721399004773"
     },
 
     {
