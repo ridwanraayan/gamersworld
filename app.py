@@ -21,7 +21,7 @@ games = [
             "Discover different regions and stories"
         ],
         "download_url": "https://genshin.hoyoverse.com/en/",
-        "image": "/static/images/genshin.png"
+        "image": "/static/images/Genshin.png"
     },
 
     {
