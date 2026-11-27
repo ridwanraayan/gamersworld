@@ -13,7 +13,7 @@ games = [
         "release": "September 28, 2020",
         "genre": "Action RPG, Open World",
         "mode": "Single-player, Co-op",
-        "description": "Explore the beautiful world of Teyvat in Genshin Impact. Meet unique characters, discover hidden secrets, fight powerful enemies and uncover the mysteries of the seven nations.",
+        "description": "Step into a vast magical world of adventures. Explore the beautiful world of Teyvat in Genshin Impact. Meet unique characters, discover hidden secrets, fight powerful enemies and uncover the mysteries of the seven nations.",
         "features": [
             "Explore a massive open world",
             "Collect and upgrade characters",
